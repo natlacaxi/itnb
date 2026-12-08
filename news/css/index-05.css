@@ -1,0 +1,19 @@
+.f input:focus{border-color:var(--ac);box-shadow:0 0 0 5px color-mix(in srgb,var(--ac) 22%,transparent),0 14px 34px -12px color-mix(in srgb,var(--ac) 55%,transparent)}
+form .btn{min-height:57px;border-radius:18px;font-size:1.03rem;overflow:hidden;background:linear-gradient(120deg,var(--ac),var(--ac2) 130%);box-shadow:0 18px 40px -10px color-mix(in srgb,var(--ac) 70%,transparent),inset 0 1px 0 rgba(255,255,255,.4)}
+form .btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.34) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
+form .btn:hover::before{transform:translateX(120%)}
+.f:has(input[type=password]) label{max-width:calc(100% - 110px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lnk{border-radius:12px;color:color-mix(in srgb,var(--ac) 70%,var(--tx))}
+.chk a{color:color-mix(in srgb,var(--ac) 70%,var(--tx))}
+.storeLink{display:flex;align-items:center;justify-content:center;gap:9px;margin:16px 0 0;padding:13px 14px;border-radius:17px;border:1px dashed var(--bd);color:var(--tx);text-decoration:none;font-weight:700;font-size:.9rem;background:var(--in);transition:all .22s}
+.storeLink::before{content:"▦";color:color-mix(in srgb,var(--ac) 70%,var(--tx));font-size:1.05rem}
+.storeLink:hover{border-style:solid;border-color:var(--ac);transform:translateY(-2px);box-shadow:0 14px 34px -14px color-mix(in srgb,var(--ac) 60%,transparent)}
+.foot{margin-top:18px}
+#instOv{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;display:grid;place-items:center;padding:20px;background:radial-gradient(900px 620px at 50% -5%,color-mix(in srgb,var(--ac) 45%,#05070f),#05070f 78%);color:#fff;animation:up .45s cubic-bezier(.2,.8,.2,1)}
+#instOv .ovc{width:100%;max-width:410px;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+#instOv img{width:124px;height:124px;border-radius:34px;box-shadow:0 0 0 8px rgba(255,255,255,.07),0 0 0 18px rgba(255,255,255,.04),0 26px 80px color-mix(in srgb,var(--ac) 75%,transparent);animation:lf 5s ease-in-out infinite}
+#instOv h2{margin:10px 0 0;font-size:1.8rem;letter-spacing:-.035em}
+#instOv p{margin:0;color:#c3cbe3;line-height:1.55;max-width:34ch}
+#instOv .btn{width:100%;margin-top:8px;min-height:58px;font-size:1.05rem}
+#instOv .lnk{color:#c3cbe3;opacity:.9}
+@supports not (color: color-mix(in srgb, red, blue)){.card{background:var(--gl)}h1{color:var(--tx);background:none}}

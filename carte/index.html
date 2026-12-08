@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Talco-IT-Networks</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e9eefb" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Talco">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/index-01.css">
+<link rel="stylesheet" href="css/index-02.css">
+<link rel="stylesheet" href="css/index-03.css">
+<link rel="stylesheet" href="css/index-04.css">
+<link rel="stylesheet" href="css/index-05.css">
+</head>
+<body>
+<div id="bn" class="hidden" role="status"></div>
+<div class="bg"><i></i><i></i><i></i></div>
+
+<iframe id="frame" title="Service" allow="camera; microphone; geolocation; clipboard-write; clipboard-read; autoplay; fullscreen; screen-wake-lock; accelerometer; gyroscope; magnetometer; picture-in-picture; web-share" referrerpolicy="origin"></iframe>
+
+<div id="splash" class="screen"><img id="sLogo" src="icon-192.png" alt=""><div class="dots"><b></b><b></b><b></b></div><div id="sStep" style="color:var(--mu);font-size:.85rem;min-height:1.2em;text-align:center;padding:0 20px"></div></div>
+
+<div id="login" class="screen hidden">
+  <div class="card">
+    <img class="logo" src="icon-192.png" alt="">
+    <h1 id="sName">Talco-IT-Networks</h1>
+    <p class="tag" id="sTag">Connectez-vous pour continuer.</p>
+    <div class="tabs" id="tabs">
+      <button type="button" class="on" data-t="in">Connexion</button>
+      <button type="button" data-t="up">Créer un compte</button>
+    </div>
+    <div id="msg" role="status"></div>
+
+    <form id="fin" class="on" autocomplete="on">
+      <div class="f"><input id="lid" placeholder=" " autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required><label for="lid">Pseudo ou e-mail</label></div>
+      <div class="f pw"><input id="lpw" type="password" placeholder=" " autocomplete="current-password" required><label for="lpw">Mot de passe</label><button type="button" class="eye" data-eye="lpw">Afficher</button></div>
+      <button class="btn" type="submit">Se connecter</button>
+      <button class="lnk" type="button" id="forgot">Mot de passe oublié ?</button>
+      <button class="lnk hidden" type="button" id="resend">Renvoyer le mail de validation</button>
+    </form>
+
+    <form id="fup" autocomplete="on">
+      <div class="f"><input id="sinv" inputmode="numeric" placeholder=" " autocomplete="off" required><label for="sinv">Code d’invitation</label></div>
+      <div class="row">
+        <div class="f"><input id="spre" placeholder=" " autocomplete="given-name" required><label for="spre">Prénom</label></div>
+        <div class="f"><input id="snom" placeholder=" " autocomplete="family-name" required><label for="snom">Nom</label></div>
+      </div>
+      <div class="f"><input id="sps" placeholder=" " autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" required><label for="sps">Pseudo</label></div>
+      <div class="row">
+        <div class="f"><input id="stel" type="tel" placeholder=" " autocomplete="tel" required><label for="stel">Téléphone</label></div>
+        <div class="f"><input id="smail" type="email" placeholder=" " autocomplete="email" required><label for="smail">E-mail</label></div>
+      </div>
+      <div class="f pw"><input id="sp1" type="password" placeholder=" " autocomplete="new-password" required><label for="sp1">Mot de passe (8 caractères min.)</label><button type="button" class="eye" data-eye="sp1">Afficher</button></div>
+      <div class="f pw"><input id="sp2" type="password" placeholder=" " autocomplete="new-password" required><label for="sp2">Confirmer le mot de passe</label><button type="button" class="eye" data-eye="sp2">Afficher</button></div>
+      <label class="chk"><input type="checkbox" id="sterms"><span>J’ai lu et j’accepte les <a href="legal.html#cgu" target="_blank" rel="noopener">conditions d’utilisation</a> et la <a href="legal.html#priv" target="_blank" rel="noopener">politique de confidentialité</a>.</span></label>
+      <button class="btn" type="submit">Créer mon compte</button>
+    </form>
+
+    <button class="lnk hidden" type="button" id="instBtn" style="width:100%">📲 Installer l’application</button>
+    <div class="hint" id="iosHint"><button type="button" id="iosX" aria-label="Fermer">×</button>Pour installer sur iPhone ou iPad : touchez <b>Partager</b> <span aria-hidden="true">⬆️</span> puis <b>Sur l’écran d’accueil</b>.</div>
+    <a class="storeLink" href="../store/">Installer d’autres applis Talco · TalcoStore</a>
+    <div class="foot"><a href="legal.html#legal" target="_blank" rel="noopener">Mentions légales</a><br>© TalcoInc2026 — GroupeTalco</div>
+  </div>
+</div>
+
+<div id="susp" class="screen hidden">
+  <div class="sm"><p id="suMsg"></p></div>
+  <div class="sf"><button class="lnk" type="button" id="suAdmin">Administrateur</button></div>
+</div>
+
+<script type="module" src="js/index-01.js"></script>
+<noscript><p style="padding:20px;font-family:sans-serif">JavaScript est nécessaire.</p></noscript>
+</body>
+</html>

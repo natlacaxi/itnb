@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Connexion | TalcoITN-3</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="icon" type="image/svg+xml" href="light/icon.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="dark/icon.svg" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="mask-icon" href="safari-pinned-tab.svg" color="#7c5cff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="msapplication-config" content="browserconfig.xml">
+  <meta name="msapplication-TileColor" content="#7c5cff">
+  <meta name="msapplication-TileImage" content="mstile-150x150.png">
+  <meta name="theme-color" content="#070a12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7ff" media="(prefers-color-scheme: light)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/login-01.css">
+<link rel="stylesheet" href="css/login-02.css">
+</head>
+
+<body>
+  <div id="prov">⚠ Service provisoire — certains services ne fonctionneront pas.</div>
+  <main>
+    <div class="card">
+      <div class="brand"><i></i>TalcoITN-3</div>
+      <p class="sub">Connectez-vous pour accéder aux services.</p>
+
+      <div class="tabs" role="tablist">
+        <button type="button" class="on" data-t="in" role="tab">Se connecter</button>
+        <button type="button" data-t="up" role="tab">Créer un compte</button>
+      </div>
+
+      <div id="msg" role="alert"></div>
+      <button type="button" class="lnk" id="resend">Renvoyer le mail de validation</button>
+
+      <!-- Connexion -->
+      <form id="fin" class="on" autocomplete="on" novalidate>
+        <label>Pseudo<input id="lid" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+        <label>Mot de passe<input id="lpw" type="password" autocomplete="current-password" required></label>
+        <button class="go" type="submit">Se connecter</button>
+        <button type="button" class="lnk" id="forgot">Mot de passe oublié ?</button>
+      </form>
+
+      <!-- Inscription -->
+      <form id="fup" autocomplete="on" novalidate>
+        <label>Code d’invitation<input id="sinv" inputmode="numeric" autocomplete="off" required></label>
+        <div class="two">
+          <label>Prénom<input id="spre" autocomplete="given-name" required></label>
+          <label>Nom<input id="snom" autocomplete="family-name" required></label>
+        </div>
+        <label>Pseudo<input id="sps" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+          <span class="hint">3 à 20 caractères : lettres, chiffres, _ ou -</span></label>
+        <label>Téléphone<input id="stel" type="tel" autocomplete="tel" required></label>
+        <label>E-mail<input id="smail" type="email" autocomplete="email" required></label>
+        <div class="two">
+          <label>Mot de passe<input id="sp1" type="password" autocomplete="new-password" required></label>
+          <label>Confirmer<input id="sp2" type="password" autocomplete="new-password" required></label>
+        </div>
+        <span class="hint">8 caractères minimum. Un mail de validation vous sera envoyé : vous devrez cliquer sur le lien
+          avant de pouvoir vous connecter.</span>
+        <button class="go" type="submit">Créer mon compte</button>
+      </form>
+
+      <a class="back" href="index.html">← Retour au portail</a>
+    </div>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="js/login-01.js"></script>
+<script src="js/login-02.js"></script>
+</body>
+
+</html>

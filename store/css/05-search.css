@@ -1,0 +1,6 @@
+.search{position:relative;max-width:560px;margin:26px auto 0}
+.search input{width:100%;font:inherit;font-size:1rem;color:var(--tx);background:var(--glass2);border:1.5px solid var(--ln);border-radius:20px;padding:17px 48px 17px 50px;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s}
+.search input:focus{outline:0;border-color:var(--a3);box-shadow:0 0 0 5px color-mix(in srgb,var(--a3) 22%,transparent),var(--shadow)}
+.search svg{position:absolute;left:18px;top:50%;width:21px;height:21px;transform:translateY(-50%);color:var(--mu);pointer-events:none}
+.search button{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--mu);font-size:1.3rem;cursor:pointer}
+.search button[hidden]{display:none}

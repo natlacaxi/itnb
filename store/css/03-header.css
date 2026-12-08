@@ -1,0 +1,7 @@
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 0 10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:13px;box-shadow:0 8px 24px color-mix(in srgb,var(--a1) 45%,transparent)}
+.brand b{font-size:1.15rem;letter-spacing:-.02em}
+.brand span{display:block;font-size:.78rem;color:var(--mu);margin-top:-2px}
+.top .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ln);background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:999px;padding:10px 16px;font-weight:600;font-size:.9rem;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.top .pill:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(0,0,0,.15)}

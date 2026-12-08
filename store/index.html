@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TalcoStore — installez toutes les applis Talco</title>
+<meta name="description" content="TalcoStore : installez toutes les applis Talco sans vous connecter. Installez, puis connectez-vous dans l'application.">
+<meta name="theme-color" content="#6d28d9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TalcoStore">
+<link rel="stylesheet" href="css/00-tokens.css">
+<link rel="stylesheet" href="css/01-base.css">
+<link rel="stylesheet" href="css/02-aurora.css">
+<link rel="stylesheet" href="css/03-header.css">
+<link rel="stylesheet" href="css/04-hero.css">
+<link rel="stylesheet" href="css/05-search.css">
+<link rel="stylesheet" href="css/06-chips.css">
+<link rel="stylesheet" href="css/07-steps.css">
+<link rel="stylesheet" href="css/08-grid.css">
+<link rel="stylesheet" href="css/09-card.css">
+<link rel="stylesheet" href="css/10-buttons.css">
+<link rel="stylesheet" href="css/11-footer.css">
+<link rel="stylesheet" href="css/12-motion.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="TalcoStore"><img src="icon-192.png" alt="" width="44" height="44"><div><b>TalcoStore</b><span>GroupeTalco</span></div></a>
+    <button class="pill" id="instStore" type="button" hidden>Installer le Store</button>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="eyebrow">Sans connexion · Gratuit</span>
+      <h1>Toutes les applis <span class="grad">Talco</span>, à portée de pouce.</h1>
+      <p>Installez les applis que vous voulez, puis connectez-vous une seule fois dans l’application.</p>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="sr" for="q">Rechercher une appli</label>
+        <input id="q" type="search" placeholder="Rechercher une appli…" autocomplete="off" enterkeyhint="search">
+        <button id="clear" type="button" aria-label="Effacer la recherche" hidden>×</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Catégories"></div>
+      <div class="count" id="count" aria-live="polite"></div>
+    </section>
+    <ol class="steps"><li>Installer l’appli</li><li>L’ouvrir depuis l’écran d’accueil</li><li>Se connecter</li></ol>
+    <ul class="grid" id="grid"></ul>
+    <p class="empty" id="empty">Aucune appli ne correspond à votre recherche.</p>
+  </main>
+</div>
+<footer class="foot">© TalcoInc2026 — GroupeTalco · <a href="../prog/legal.html#legal">Mentions légales</a></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/00-namespace.js"></script>
+<script src="js/01-apps-data.js"></script>
+<script src="js/02-dom.js"></script>
+<script src="js/03-icons.js"></script>
+<script src="js/04-render.js"></script>
+<script src="js/05-svg.js"></script>
+<script src="js/06-search.js"></script>
+<script src="js/07-pwa.js"></script>
+<script src="js/08-main.js"></script>
+</body>
+</html>

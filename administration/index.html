@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TalcoAdministration | Talco-IT-Networks</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/index-01.css">
+</head>
+<body>
+<main>
+  <h1>TalcoAdministration</h1>
+  <p class="sub">Gestion des comptes TalcoITN (portail) et Talco Exchange — réservé aux admins.</p>
+  <div id="msg" class="card">Vérification de la session…</div>
+  <div id="app" class="hidden">
+    <div class="card">
+      <h2>Réinitialisation</h2>
+      <p class="sub">Supprime les données de tous les comptes sauf les admins (Anton et Talco). Les comptes de connexion Firebase se suppriment dans la console (Authentication › Users).</p>
+      <div class="bar">
+        <button class="d" id="rAll">Tout réinitialiser (ITN + Exchange)</button>
+        <button class="d" id="rItn">ITN seul</button>
+        <button class="d" id="rEx">Exchange seul</button>
+        <button id="reload">Actualiser</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Bannière du haut</h2>
+      <p class="sub">Message affiché en haut du portail et des pages de connexion.</p>
+      <textarea id="bTxt" rows="2" maxlength="300" placeholder="Votre message…"></textarea>
+      <div class="bar" style="margin-top:10px">
+        <label class="opt"><input type="checkbox" id="bOn"> Afficher</label>
+        <label class="opt"><input type="checkbox" id="bScroll"> Défilant</label>
+        <select id="bTone" style="width:auto"><option value="warn">Orange</option><option value="info">Bleu</option><option value="error">Rouge</option></select>
+        <button class="p" id="bSave">Enregistrer</button>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Services</h2>
+      <p class="sub">Suspendre un service bloque son ouverture pour tout le monde sauf les admins. Le message s’affiche à la place.</p>
+      <label class="opt" style="display:block"><span style="font-weight:600">Message par défaut</span><textarea class="tx" id="dMsg" rows="2" maxlength="300"></textarea></label>
+      <div class="bar" style="margin:8px 0 14px"><button id="dSave">Enregistrer le message par défaut</button></div>
+      <div class="list" id="svcs"></div>
+    </div>
+    <div class="card"><h2>Comptes TalcoITN <span id="n2"></span></h2><div class="list" id="l2"></div></div>
+    <div class="card"><h2>Comptes Exchange <span id="n3"></span></h2><div class="list" id="l3"></div></div>
+    <div class="card"><h2>Journal</h2><div id="log"></div></div>
+  </div>
+</main>
+<script type="module" src="js/index-01.js"></script>
+</body>
+</html>

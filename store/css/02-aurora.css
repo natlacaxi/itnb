@@ -1,0 +1,10 @@
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  background:radial-gradient(1200px 700px at 12% -10%,color-mix(in srgb,var(--a1) 22%,transparent),transparent 60%),radial-gradient(900px 600px at 100% 10%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 60%),var(--bg)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:46vmax;height:46vmax;left:-14vmax;top:-16vmax;background:var(--a1)}
+.aurora i:nth-child(2){width:40vmax;height:40vmax;right:-12vmax;top:12vmax;background:var(--a2);animation-delay:-7s}
+.aurora i:nth-child(3){width:34vmax;height:34vmax;left:28%;bottom:-18vmax;background:var(--a3);animation-delay:-13s}
+.aurora i:nth-child(4){width:22vmax;height:22vmax;right:20%;bottom:6vmax;background:var(--a4);opacity:.35;animation-delay:-4s}
+.aurora::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,var(--bg) 100%);opacity:.55}
+@keyframes drift{to{transform:translate3d(7vmax,5vmax,0) scale(1.15)}}
+@media (prefers-color-scheme:light){.aurora i{opacity:.3}}
