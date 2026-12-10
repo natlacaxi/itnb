@@ -16,7 +16,7 @@ Déposer le zip à la racine du dépôt : le workflow le décompresse **dans le 
 - `browserconfig.xml`
 - `carte/` — 20 fichiers (css/, js/)
 - `cloud/` — 22 fichiers (css/, js/)
-- `css/` — 8 fichiers
+- `css/` — 11 fichiers
 - `dark/` — 12 fichiers
 - `exchange-3/` — 21 fichiers (css/, js/)
 - `favicon-16.png`
@@ -24,6 +24,7 @@ Déposer le zip à la racine du dépôt : le workflow le décompresse **dans le 
 - `favicon-48.png`
 - `favicon-96.png`
 - `favicon.ico`
+- `glow.js`
 - `gray/` — 12 fichiers
 - `icon-192.png`
 - `icon-512.png`
@@ -48,6 +49,6 @@ Déposer le zip à la racine du dépôt : le workflow le décompresse **dans le 
 
 ## Langages
 
-CSS : 76, JavaScript : 38, HTML : 23, YAML : 1, Kotlin : 1, Python : 1, C : 1
+CSS : 79, JavaScript : 39, HTML : 23, YAML : 1, Kotlin : 1, Python : 1, C : 1
 
 Les dossiers `tools/` (Python, C, Kotlin, JS) ne sont pas publiés.

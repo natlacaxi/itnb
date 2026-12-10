@@ -14,5 +14,5 @@
     const SERVICES = {
       Administration: "administration/", Cloud: "cloud/", Exchange: "exchange-3/", Intelligence: "../talco-ia/", Map: "carte/",
       "Mobilités": "talcom/", Music: "../musica/", Musimix: "../mix/", News: "news/", Player: "player/",
-      Prog: "prog/", Store: "store/", Time: "time/", Watcher: "../yt/", Word: "word/"
+      Prog: "prog/", Store: "store/", InterimCloud: "../clint/", "GTA VI": "../car/", DNW: "../td/", "Générateur EDT": "../edt/", Awake: "../aw/", Time: "time/", Watcher: "../yt/", Word: "word/"
     };

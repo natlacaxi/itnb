@@ -150,3 +150,5 @@ html {
         box-shadow: none
       }
     }
+/* ===== GLOWUP-ITNB : aurore, verre, halos (surcharge visuelle ; les réglages « Personnaliser » — accent, flou, opacité, fond — restent actifs) ===== */
+:root{--rose:#ff5fa8}

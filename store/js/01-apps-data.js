@@ -144,6 +144,74 @@ TS.apps = [
   "base": "../../yt/"
  },
  {
+  "id": "interimcloud",
+  "name": "TalcoInterimCloud",
+  "tag": "Le bloc-notes en ligne : dossiers, étiquettes, code à 6 chiffres et synchronisation en temps réel.",
+  "cat": "Productivité",
+  "folder": "clint",
+  "c1": "#0ea5e9",
+  "c2": "#6366f1",
+  "install": false,
+  "base": "../../clint/",
+  "icon": "icon.svg"
+ },
+ {
+  "id": "gta6",
+  "name": "GTA VI",
+  "tag": "Grand Talco Auto VI : jeu d’action en ville ouverte — conduite, missions et courses-poursuites.",
+  "cat": "Jeux",
+  "folder": "car",
+  "c1": "#7e22ce",
+  "c2": "#f43f5e",
+  "install": false,
+  "base": "../../car/",
+  "icon": "logo.png"
+ },
+ {
+  "id": "dnw",
+  "name": "TalcoDNW",
+  "tag": "Talco-Distancial Networks Working : pilote tes écrans à distance — prompteur et présentation, code à 6 chiffres.",
+  "cat": "Outils",
+  "folder": "td",
+  "c1": "#0f766e",
+  "c2": "#22d3ee",
+  "install": false,
+  "base": "../../td/",
+  "icon": "icons/logo-96.png"
+ },
+ {
+  "id": "edt",
+  "name": "Générateur EDT",
+  "tag": "Éditeur d’emploi du temps : cours, couleurs, absences, jours fériés, export PDF. Fonctionne hors ligne.",
+  "cat": "Productivité",
+  "folder": "edt",
+  "c1": "#00a7b5",
+  "c2": "#2f6bff",
+  "install": false,
+  "base": "../../edt/",
+  "icons": [
+   "icon-192.png",
+   "icons/icon-192.png",
+   "favicon.ico"
+  ]
+ },
+ {
+  "id": "awake",
+  "name": "TalcoAwake",
+  "tag": "L’alarme qui te réveille pour de bon : appuie pour prouver que tu es réveillé. Utilisable sans internet.",
+  "cat": "Outils",
+  "folder": "aw",
+  "c1": "#7c3aed",
+  "c2": "#f43f5e",
+  "install": false,
+  "base": "../../aw/",
+  "icons": [
+   "icons/icon-192.png",
+   "icon-192.png",
+   "favicon.ico"
+  ]
+ },
+ {
   "id": "portail",
   "name": "TalcoITN",
   "tag": "Le portail : toutes les applis Talco au même endroit.",
@@ -155,4 +223,4 @@ TS.apps = [
   "base": "../"
  }
 ];
-TS.cats = ["Toutes", "Communication", "Productivité", "Outils", "Voyage", "Médias"];
+TS.cats = ["Toutes", "Communication", "Productivité", "Outils", "Voyage", "Médias", "Jeux"];

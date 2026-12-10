@@ -16,6 +16,11 @@
       ["Player", "Lecteur multimédia universel HD/4K.", "#dc2626,#f87171"],
       ["Prog", "Environnement de développement & outils de dev.", "#4f46e5,#818cf8"],
       ["Scientis", "Recherche avancée, calculs & data science.", "#0f766e,#14b8a6"],
+      ["InterimCloud", "Bloc-notes en ligne : dossiers, étiquettes, code à 6 chiffres, synchro temps réel.", "#0ea5e9,#6366f1"],
+      ["GTA VI", "Grand Talco Auto VI : jeu d’action en ville ouverte.", "#7e22ce,#f43f5e"],
+      ["DNW", "Talco-Distancial Networks Working : prompteur et présentation à distance.", "#0f766e,#22d3ee"],
+      ["Générateur EDT", "Éditeur d’emploi du temps : cours, couleurs, absences, export PDF.", "#00a7b5,#2f6bff"],
+      ["Awake", "L’alarme qui te réveille pour de bon.", "#7c3aed,#f43f5e"],
       ["Store", "Installez toutes les applis Talco, sans connexion.", "#6d28d9,#ec4899"],
       ["Time", "Gestion du temps, chronométrie & plannings.", "#7c3aed,#a78bfa"],
       ["Watcher", "Surveillance & analyse de données temps réel.", "#d97706,#f59e0b"],
@@ -48,9 +53,3 @@
       $("#dots").children[i].classList.toggle("up", !!s.val());
       $("#srv").textContent = $("#dots").querySelectorAll(".up").length + "/5";
     }));
-
-    /* ===== Préférences (ordre, couleur, verre, opacité, fond) ===== */
-    let ME = null, P = Object.assign({}, DEF), WP = "";
-    try { Object.assign(P, JSON.parse(localStorage.getItem(PK)) || {}) } catch (e) { }
-    try { WP = localStorage.getItem(WK) || "" } catch (e) { }
-    const order = () => { const o = (P.order || []).filter(n => NAMES.includes(n)); NAMES.forEach(n => { if (!o.includes(n)) o.push(n) }); return o };

@@ -1,3 +1,9 @@
+    function whoAmI() {
+      return new Promise(res => {
+        const off = auths[AUTH_I].onAuthStateChanged(u => { off(); res(u) });
+        setTimeout(() => res(null), 6000);
+      });
+    }
     (async () => {
       const u = await whoAmI();
       const out = () => { try { localStorage.removeItem(KEY) } catch (e) { } };

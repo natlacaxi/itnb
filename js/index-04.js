@@ -1,3 +1,12 @@
+    function openSvc(name) {
+      name = String(name || "").replace(/^Talco/, "");
+      if (!BYNAME[name]) return;
+      if (!ME) { location.assign(LOGIN_URL + "?to=" + encodeURIComponent(name)); return }
+      const u = urlOf(name);
+      if (!u) { toast("Service provisoire : Talco" + name + " n’est pas encore disponible."); return }
+      frame.src = u; frame.classList.add("on"); back.classList.add("on");
+      document.documentElement.style.overflow = "hidden"; history.pushState({ svc: name }, "");
+    }
     function closeSvc(pop) {
       if (!frame.classList.contains("on")) return;
       frame.classList.remove("on"); back.classList.remove("on"); document.documentElement.style.overflow = "";
@@ -17,7 +26,7 @@
 
     /* ===== Panneau Personnaliser ===== */
     function renderOrder() {
-      $("#ord").innerHTML = order().map((n, i) => `<li><span>Talco${n}</span><span><button type="button" data-i="${i}" data-d="-1" aria-label="Monter">▲</button><button type="button" data-i="${i}" data-d="1" aria-label="Descendre">▼</button></span></li>`).join("");
+      $("#ord").innerHTML = order().map((n, i) => `<li><span>${disp(n)}</span><span><button type="button" data-i="${i}" data-d="-1" aria-label="Monter">▲</button><button type="button" data-i="${i}" data-d="1" aria-label="Descendre">▼</button></span></li>`).join("");
     }
     function syncPanel() {
       $("#pc").value = P.color; $("#pb").value = P.blur; $("#po").value = P.op;
@@ -56,9 +65,3 @@
 
     /* ===== Démarrage ===== */
     applyPrefs(); renderGrid();
-    function whoAmI() {
-      return new Promise(res => {
-        const off = auths[AUTH_I].onAuthStateChanged(u => { off(); res(u) });
-        setTimeout(() => res(null), 6000);
-      });
-    }

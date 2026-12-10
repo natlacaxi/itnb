@@ -4,6 +4,8 @@ TS.icon = function (a) {
   var img = new Image(); img.alt = ""; img.decoding = "async";
   img.onload = function () { if (img.naturalWidth >= 16) box.textContent = "", box.appendChild(img); };
   box.textContent = a.name.replace(/^Talco/, "").charAt(0) || "T";
-  img.src = a.base + "icon-192.png";
+  var c = (a.icons || [a.icon || "icon-192.png"]).slice(), n = 0;
+  img.onerror = function () { n++; if (n < c.length) img.src = a.base + c[n]; };
+  img.src = a.base + c[0];
   return box;
 };

@@ -1,3 +1,8 @@
+    /* ===== Préférences (ordre, couleur, verre, opacité, fond) ===== */
+    let ME = null, P = Object.assign({}, DEF), WP = "";
+    try { Object.assign(P, JSON.parse(localStorage.getItem(PK)) || {}) } catch (e) { }
+    try { WP = localStorage.getItem(WK) || "" } catch (e) { }
+    const order = () => { const o = (P.order || []).filter(n => NAMES.includes(n)); NAMES.forEach(n => { if (!o.includes(n)) o.push(n) }); return o };
     function applyPrefs() {
       const r = document.documentElement.style;
       r.setProperty("--cy", P.color); r.setProperty("--blur", P.blur + "px"); r.setProperty("--op", P.op / 100);
@@ -14,6 +19,7 @@
 
     /* ===== Grille ===== */
     const L = n => n.slice(0, 1);
+    const disp = n => (["GTA VI", "Générateur EDT"].includes(n) ? n : "Talco" + n);   /* ces noms n'ont pas le préfixe Talco */
     const urlOf = n => SERVICES[n] ? new URL(SERVICES[n], BASE).href : null;
     function renderGrid() {
       $("#grid").innerHTML = order().map((name, k) => {
@@ -21,12 +27,12 @@
         return `<button class="m${soon ? " soon" : ""}" data-n="${name}" data-s="${("talco" + name + " " + m[1]).toLowerCase()}">
     <span class="n">${L(name)} · ${String(k + 1).padStart(2, "0")}</span>
     <div class="ic" style="background:linear-gradient(145deg,${a},${b})"><b${emo ? ' class="em"' : ""}>${emo ? "🎵" : L(name)}</b></div>
-    <h3>Talco${name}${soon ? "<small>Bientôt</small>" : ""}</h3><p>${m[1]}</p></button>`;
+    <h3>${disp(name)}${soon ? "<small>Bientôt</small>" : ""}</h3><p>${m[1]}</p></button>`;
       }).join("") + `<div class="m more"><div class="plus">+</div><b>Et bien d’autres…</b><span>De nouvelles fonctionnalités seront ajoutées très prochainement.</span></div>`;
       /* Favicon de chaque service si disponible (sinon la lettre reste affichée) */
       document.querySelectorAll(".m[data-n] .ic").forEach(el => {
         const u = urlOf(el.parentNode.dataset.n); if (!u) return;
-        const c = [u + "icon-192.png", u + "favicon.ico", u + "icons/icon-192.png", u + "icons/favicon-48.png"];
+        const c = [u + "icon-192.png", u + "favicon.ico", u + "icons/icon-192.png", u + "icons/favicon-48.png", u + "icon.svg", u + "logo.png", u + "icons/logo-96.png"];
         (function next(i) {
           if (i >= c.length) return;
           const im = new Image();
@@ -52,12 +58,3 @@
 
     /* ===== Ouverture d’un service (iframe) — connexion obligatoire ===== */
     const frame = $("#frame"), back = $("#back");
-    function openSvc(name) {
-      name = String(name || "").replace(/^Talco/, "");
-      if (!BYNAME[name]) return;
-      if (!ME) { location.assign(LOGIN_URL + "?to=" + encodeURIComponent(name)); return }
-      const u = urlOf(name);
-      if (!u) { toast("Service provisoire : Talco" + name + " n’est pas encore disponible."); return }
-      frame.src = u; frame.classList.add("on"); back.classList.add("on");
-      document.documentElement.style.overflow = "hidden"; history.pushState({ svc: name }, "");
-    }
