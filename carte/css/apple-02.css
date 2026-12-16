@@ -1,0 +1,23 @@
+.f input{min-height:54px;border:0;border-radius:13px;background:var(--a-fill);color:var(--a-lbl);font:400 17px var(--a-font);box-shadow:none}
+.f input:focus{background:var(--a-fill);box-shadow:0 0 0 3.5px color-mix(in srgb,var(--ac) 34%,transparent)}
+.f label{color:var(--a-lbl2)}
+form .btn{min-height:52px;border-radius:14px;background:var(--ac);color:#fff;font:600 17px var(--a-font);letter-spacing:-.015em;box-shadow:none;transition:transform .3s var(--a-spring),filter .2s}
+form .btn::before{display:none}
+form .btn:hover{filter:brightness(1.07)}
+form .btn:active{transform:scale(.97)}
+.lnk,.chk a{color:var(--ac)}
+.storeLink{display:flex;align-items:center;justify-content:center;gap:9px;margin:16px 0 0;padding:13px 14px;text-decoration:none;border:0;background:var(--a-fill);border-radius:14px;color:var(--a-lbl);font-weight:600;font-size:15px;transition:background .2s,transform .3s var(--a-spring)}
+.storeLink:active{transform:scale(.98)}
+.storeLink::before{content:"⊞";color:var(--ac)}
+.storeLink:hover{transform:none;box-shadow:none;background:var(--a-fill2)}
+.foot,.foot a{color:var(--a-lbl3)}
+#instOv{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;display:grid;place-items:center;padding:20px;background:radial-gradient(900px 600px at 50% -8%,color-mix(in srgb,var(--ac) 30%,var(--a-bg)),var(--a-bg) 72%);color:var(--a-lbl);backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px)}
+#instOv img{width:112px;height:112px;border-radius:22.37%;box-shadow:0 22px 60px -10px rgba(0,0,0,.5);animation:none}
+#instOv .ovc{width:100%;max-width:410px;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+#instOv h2{margin:10px 0 0;font-size:28px;font-weight:700;letter-spacing:-.035em}
+#instOv p{color:var(--a-lbl2);font-size:17px}
+#instOv .btn{display:flex;align-items:center;justify-content:center;width:100%;margin-top:8px;border:0;cursor:pointer;background:var(--ac);color:#fff;border-radius:14px;font:600 17px var(--a-font);min-height:54px;box-shadow:none}
+#instOv .btn:disabled{opacity:.55;cursor:default}
+#instOv p{margin:0;max-width:34ch;line-height:1.5}
+#instOv .lnk{background:none;border:0;cursor:pointer;font:600 17px var(--a-font);padding:10px}
+#instOv .lnk{color:var(--ac);opacity:1}

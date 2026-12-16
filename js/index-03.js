@@ -5,7 +5,7 @@
     const order = () => { const o = (P.order || []).filter(n => NAMES.includes(n)); NAMES.forEach(n => { if (!o.includes(n)) o.push(n) }); return o };
     function applyPrefs() {
       const r = document.documentElement.style;
-      r.setProperty("--cy", P.color); r.setProperty("--blur", P.blur + "px"); r.setProperty("--op", P.op / 100);
+      P.color === "#22d3ee" ? r.removeProperty("--cy") : P.color === "#22d3ee" ? r.removeProperty("--cy") : P.color === "#22d3ee" ? r.removeProperty("--cy") : P.color === "#22d3ee" ? r.removeProperty("--cy") : P.color === "#22d3ee" ? r.removeProperty("--cy") : r.setProperty("--cy", P.color);   /* couleur par defaut = bleu systeme Apple */   /* couleur par defaut = bleu systeme Apple */   /* couleur par defaut = bleu systeme Apple */   /* couleur par defaut = bleu systeme Apple */   /* couleur par defaut = bleu systeme Apple */ r.setProperty("--blur", P.blur + "px"); r.setProperty("--op", P.op / 100);
       $("#wp").style.backgroundImage = WP ? "url(" + WP + ")" : "none";
     }
     let tmr;
